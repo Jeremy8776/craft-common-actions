@@ -753,7 +753,7 @@ jobs:
           } >> "$GITHUB_ENV"
 
       - name: Build the test archive
-        uses: storytold/craft-common-actions/actions/gate-run@main
+        uses: Jeremy8776/craft-common-actions/actions/gate-run@c5200c307fcbc48ea7a901674da4ddac80cc902b
         with:
           command: ${{ inputs.archive-command }}
           timeout-minutes: ${{ inputs.gate-timeout-minutes }}
@@ -896,7 +896,7 @@ jobs:
 
       - name: After the archive
         if: inputs.after-archive-command != ''
-        uses: storytold/craft-common-actions/actions/gate-run@main
+        uses: Jeremy8776/craft-common-actions/actions/gate-run@c5200c307fcbc48ea7a901674da4ddac80cc902b
         with:
           command: ${{ inputs.after-archive-command }}
           timeout-minutes: ${{ inputs.gate-timeout-minutes }}
@@ -994,7 +994,7 @@ jobs:
           caller-setup: "false"
 
       - name: Gate
-        uses: storytold/craft-common-actions/actions/gate-run@main
+        uses: Jeremy8776/craft-common-actions/actions/gate-run@c5200c307fcbc48ea7a901674da4ddac80cc902b
         with:
           command: ${{ inputs.lint-command }}
           timeout-minutes: ${{ inputs.gate-timeout-minutes }}
@@ -1124,7 +1124,7 @@ jobs:
           } >> "$GITHUB_ENV"
 
       - name: Gate
-        uses: storytold/craft-common-actions/actions/gate-run@main
+        uses: Jeremy8776/craft-common-actions/actions/gate-run@c5200c307fcbc48ea7a901674da4ddac80cc902b
         with:
           command: >-
             ${{ matrix.part == 'warm' && inputs.warm-command
@@ -1329,7 +1329,7 @@ jobs:
           } >> "$GITHUB_ENV"
 
       - name: Gate
-        uses: storytold/craft-common-actions/actions/gate-run@main
+        uses: Jeremy8776/craft-common-actions/actions/gate-run@c5200c307fcbc48ea7a901674da4ddac80cc902b
         with:
           command: ${{ inputs.warm-command }}
           timeout-minutes: ${{ inputs.gate-timeout-minutes }}
